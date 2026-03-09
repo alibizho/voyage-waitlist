@@ -1,0 +1,19 @@
+{
+  "name": "Voyage - AI Travel Agency",
+  "short_name": "Voyage",
+  "description": "AI-powered travel agency. Tell us your destination — we find the best flights. Join the waitlist.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#2a2a2a",
+  "orientation": "portrait-primary",
+  "categories": ["travel", "lifestyle"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

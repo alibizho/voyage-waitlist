@@ -1,0 +1,7 @@
+# Voyage AI Travel Agency
+# https://voyage.com
+
+User-agent: *
+Allow: /
+
+Sitemap: https://voyage.com/sitemap.xml
